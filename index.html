@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="ToolNova offers free, fast and easy online calculators, text tools, image tools and unit converters.">
+  <meta name="theme-color" content="#101b35">
+  <title>ToolNova — Free Online Tools</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="ToolNova home"><span class="brand-mark">✦</span> ToolNova</a>
+    <nav class="top-nav" aria-label="Main navigation">
+      <a href="#tools">All tools</a><a href="#about">About</a><a href="#footer">Contact</a>
+    </nav>
+    <a class="header-cta" href="#tools">Explore tools <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <div class="eyebrow"><span class="eyebrow-dot"></span> SIMPLE · FREE · USEFUL</div>
+        <h1>Everyday tasks.<br><span>Made easier.</span></h1>
+        <p>Useful online tools that help you calculate, convert, write and create — all in one place.</p>
+        <div class="hero-search">
+          <span aria-hidden="true">⌕</span>
+          <input id="searchInput" type="search" placeholder="Search a tool..." aria-label="Search tools">
+          <kbd>/</kbd>
+        </div>
+        <div class="hero-note"><span>✓</span> Free to use <span>✓</span> No sign-up <span>✓</span> Mobile friendly</div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="floating-card card-main"><div class="mini-icon blue">▦</div><b>Smart tools</b><small>One useful place</small><div class="mini-bars"><i></i><i></i><i></i><i></i><i></i></div></div>
+        <div class="floating-card card-small"><div class="mini-icon violet">％</div><b>Quick results</b><small>In seconds</small></div>
+        <div class="floating-card card-bottom"><div class="mini-icon mint">↗</div><b>Work smarter</b></div>
+        <div class="hero-sparkle">✦</div>
+      </div>
+    </section>
+
+    <section class="tools-section" id="tools">
+      <div class="section-heading">
+        <div><div class="section-kicker">THE TOOLBOX</div><h2>Find the right tool</h2><p>Pick a tool and get things done in a few clicks.</p></div>
+        <div class="tool-count"><strong id="toolCount">10</strong><span>free tools</span></div>
+      </div>
+      <div class="category-tabs" role="group" aria-label="Filter tools">
+        <button class="tab active" data-category="All">All tools</button>
+        <button class="tab" data-category="Calculators">Calculators</button>
+        <button class="tab" data-category="Text">Text tools</button>
+        <button class="tab" data-category="Images">Image tools</button>
+        <button class="tab" data-category="Converters">Converters</button>
+      </div>
+      <div class="tool-grid" id="toolGrid"></div>
+      <div class="empty-state" id="emptyState" hidden>No tools found. Try another search.</div>
+    </section>
+
+    <section class="why-section" id="about">
+      <div><div class="section-kicker">WHY TOOLNOVA</div><h2>Less effort.<br><span>More done.</span></h2></div>
+      <div class="why-grid">
+        <article><span class="why-icon">⚡</span><h3>Fast by design</h3><p>Tools run directly in your browser for quick results.</p></article>
+        <article><span class="why-icon">♧</span><h3>Simple to use</h3><p>Clear controls and helpful results without unnecessary steps.</p></article>
+        <article><span class="why-icon">▣</span><h3>Privacy-minded</h3><p>Image tools process files on your device; files are not uploaded to our server.</p></article>
+      </div>
+    </section>
+
+    <section class="cta-strip">
+      <div><div class="section-kicker">A BETTER WAY TO GET IT DONE</div><h2>Your useful toolkit starts here.</h2><p>Choose a tool above — no account required.</p></div>
+      <a href="#tools" class="cta-button">Explore all tools <span>→</span></a>
+    </section>
+  </main>
+
+  <footer id="footer">
+    <a class="brand footer-brand" href="#"><span class="brand-mark">✦</span> ToolNova</a>
+    <p>Free online tools for everyday tasks.</p>
+    <div class="footer-links"><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms</a><a href="mailto:hello@toolnova.example">Contact</a></div>
+    <small>© <span id="year"></span> ToolNova. All rights reserved.</small>
+  </footer>
+
+  <div class="modal-backdrop" id="toolModal" hidden>
+    <section class="tool-modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal-top"><div><div class="section-kicker" id="modalCategory">TOOL</div><h2 id="modalTitle">Tool title</h2></div><button class="close-modal" id="closeModal" aria-label="Close tool">×</button></div>
+      <div id="toolBody" class="tool-body"></div>
+      <p class="modal-footnote">ToolNova processes calculations in your browser. Check important results before relying on them.</p>
+    </section>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
