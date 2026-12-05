@@ -1,4 +1,6 @@
 [build]
+  # Static site: no build step. Overrides the build command set in the Netlify UI.
+  command = "echo \"Static site - no build step\""
   publish = "."
 
 [[headers]]
