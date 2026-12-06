@@ -15,7 +15,7 @@ let activeCategory="All";
 function renderTools(){
  const q=search.value.trim().toLowerCase();
  const shown=tools.filter(t=>(activeCategory==="All"||t.category===activeCategory)&&(t.name+" "+t.desc+" "+t.category).toLowerCase().includes(q));
- grid.innerHTML=shown.map(t=>`<button class="tool-card" data-id="${t.id}"><span class="card-arrow">↗</span><span class="tool-icon">${t.icon}</span><strong>${t.name}</strong><small>${t.desc}</small></button>`).join("");
+ grid.innerHTML=shown.map(t=>`<a class="tool-card" href="${t.id}.html"><span class="card-arrow">↗</span><span class="tool-icon">${t.icon}</span><strong>${t.name}</strong><small>${t.desc}</small></a>`).join("");
  count.textContent=shown.length;
  document.getElementById("emptyState").hidden=shown.length!==0;
 }

@@ -1,7 +1,16 @@
-
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url>
-    <loc>https://toolnovagrand.netlify.app/</loc>
-  </url>
+  <url><loc>https://toolnovagrand.netlify.app/</loc></url>
+  <url><loc>https://toolnovagrand.netlify.app/age.html</loc></url>
+  <url><loc>https://toolnovagrand.netlify.app/percentage.html</loc></url>
+  <url><loc>https://toolnovagrand.netlify.app/discount.html</loc></url>
+  <url><loc>https://toolnovagrand.netlify.app/bmi.html</loc></url>
+  <url><loc>https://toolnovagrand.netlify.app/word.html</loc></url>
+  <url><loc>https://toolnovagrand.netlify.app/character.html</loc></url>
+  <url><loc>https://toolnovagrand.netlify.app/case.html</loc></url>
+  <url><loc>https://toolnovagrand.netlify.app/compress.html</loc></url>
+  <url><loc>https://toolnovagrand.netlify.app/resize.html</loc></url>
+  <url><loc>https://toolnovagrand.netlify.app/unit.html</loc></url>
+  <url><loc>https://toolnovagrand.netlify.app/privacy.html</loc></url>
+  <url><loc>https://toolnovagrand.netlify.app/terms.html</loc></url>
 </urlset>
